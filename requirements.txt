@@ -20,7 +20,7 @@ omegaconf
 packaging
 pyyaml
 numpy<2.0.0
-pydantic<=2.10.6
+pydantic>=2.11.0
 pandas>=2.0.0
 av
 librosa
